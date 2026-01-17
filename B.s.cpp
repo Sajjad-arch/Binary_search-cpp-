@@ -1,11 +1,11 @@
-Challenge: A sorted array has been rotated at some pivot point
+/* Challenge: A sorted array has been rotated at some pivot point
 •	Example: [4,5,6,7,0,1,2] (originally [0,1,2,4,5,6,7])
 •	Goal: Find target using binary search in O(log n) time
 •	Key Insight: One half is always sorted - determine which half and search accordingly
 Test Cases:
 •	Array: [4,5,6,7,0,1,2], search for 0 → Found at index 4
 •	Array: [15,18,2,3,6,12], search for 6 → Found at index 4
-SOLVE :
+SOLVE : */
 
 #include <iostream>
 #include <vector>
